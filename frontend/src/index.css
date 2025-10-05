@@ -1,0 +1,41 @@
+/* src/index.css enhancements */
+
+/* Tailwind directives remain */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Inter Font */
+body {
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+  background: linear-gradient(to bottom, #f3f4f6, #ffffff);
+  color: #1f2937;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Enhance buttons globally */
+button {
+  cursor: pointer;
+  border: none;
+}
+
+/* Section titles with underline effect */
+h2 {
+  position: relative;
+}
+
+h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #3b82f6; /* Tailwind blue-500 */
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
